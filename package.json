@@ -1,5 +1,5 @@
 {
-  "name": "my-app",
+  "name": "react-fundamentals-lab",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "next": "16.0.8",
+    "prop-types": "^15.8.1",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
