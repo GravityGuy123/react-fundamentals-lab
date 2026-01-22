@@ -2,6 +2,13 @@ import LikeButton from "./LikeButton";
 import LikeButton2 from "./LikeButton2";
 import LikeButton3 from "./LikeButton3";
 import WorkingCounter, { WorkingCounter2 } from "./WorkingCounter";
+import Counter from "./Counter";
+import Counter2 from "./Counter2";
+import BackCounter from "./BackCounter";
+import MainCounter from "./MainCounter";
+import MainCounter2 from "./MainCounter2";
+import MainCounter3 from "./MainCounter3";
+import NameForm from "./NameForm";
 
 export default function UseStateHero() {
 
@@ -19,12 +26,40 @@ export default function UseStateHero() {
                 <LikeButton3 />
             </div>
 
-            <div className="flex flex-col items-center mb-4">
+            {/* <div className="flex flex-col items-center mb-4">
                 <WorkingCounter />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mb-4">
+                <WorkingCounter2 />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mb-4">
+                <Counter />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mb-4">
+                <Counter2 />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mt-4">
+                <BackCounter />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mt-4">
+                <MainCounter />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mt-4">
+                <MainCounter2 />
+            </div> */}
+
+            <div className="flex flex-col items-center mt-4">
+                <MainCounter3 />
             </div>
 
-            <div className="flex flex-col items-center mb-4">
-                <WorkingCounter2 />
+            <div className="flex flex-col items-center mt-4">
+                <NameForm />
             </div>
         </section>
     )

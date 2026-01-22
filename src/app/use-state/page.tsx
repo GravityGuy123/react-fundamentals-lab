@@ -24,7 +24,7 @@ export default function UseStatePage() {
 
     const hourColors = [
         "bg-slate-900",         // 0
-        "bg-gray-800",          // 1
+        "bg-bg-fuchsia-400",    // 1
         "bg-gray-700",          // 2
         "bg-gray-600",          // 3
         "bg-indigo-900",        // 4
@@ -42,7 +42,7 @@ export default function UseStatePage() {
         "bg-lime-500",          // 16
         "bg-orange-400",        // 17
         "bg-orange-500",        // 18
-        "bg-red-500",           // 19
+        "bg-red-600",           // 19
         "bg-rose-600",          // 20
         "bg-purple-700",        // 21
         "bg-purple-800",        // 22
@@ -52,10 +52,10 @@ export default function UseStatePage() {
     const bgClass = hourColors[hour];
 
     return (
-        <section className={`min-h-screen ${bgClass} transition-colors duration-500`}>
+        <section className="min-h-screen">
             {/* Live Time */}
             <div className="flex justify-center items-center py-6">
-                <div className="bg-black/40 text-white px-4 py-2 rounded-lg">
+                <div className={`${bgClass} transition-colors duration-500 text-white px-4 py-2 rounded-lg`}>
                     Current time: {time.toLocaleTimeString()}
                 </div>
             </div>
@@ -67,7 +67,6 @@ export default function UseStatePage() {
         </section>
     );
 }
-
 
 
 
@@ -108,10 +107,10 @@ export default function UseStatePage() {
 //     }
 
 //     return (
-//         <section className={`min-h-screen ${bgClass} transition-colors duration-500`}>
+//         <section className="min-h-screen transition-colors duration-500">
 //             {/* Live Time */}
 //             <div className="flex justify-center items-center py-6">
-//                 <div className="bg-black/40 text-white px-4 py-2 rounded-lg">
+//                 <div className={`${bgClass} bg-black/40 text-white px-4 py-2 rounded-lg`}>
 //                     Current time: {time.toLocaleTimeString()}
 //                 </div>
 //             </div>
