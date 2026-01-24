@@ -9,6 +9,9 @@ import MainCounter from "./MainCounter";
 import MainCounter2 from "./MainCounter2";
 import MainCounter3 from "./MainCounter3";
 import NameForm from "./NameForm";
+import MultiInputForm from "./MultiInputForm";
+import FormWithObject from "./FormWithObject";
+import CharacterCounter from "./CharacterCounter";
 
 export default function UseStateHero() {
 
@@ -58,8 +61,20 @@ export default function UseStateHero() {
                 <MainCounter3 />
             </div>
 
-            <div className="flex flex-col items-center mt-4">
+            {/* <div className="flex flex-col items-center mt-4">
                 <NameForm />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mt-4">
+                <MultiInputForm />
+            </div> */}
+
+            {/* <div className="flex flex-col items-center mt-4">
+                <FormWithObject />
+            </div> */}
+
+            <div className="flex flex-col items-center mt-4">
+                <CharacterCounter />
             </div>
         </section>
     )
